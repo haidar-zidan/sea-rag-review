@@ -1,0 +1,75 @@
+query_no,strand,result_file,search,filter,per_page,records
+1,system,sys_1,retrieval-augmented generation chatbot Indonesian university,from_publication_date:2024-01-01,20,20
+2,system,sys_2,retrieval-augmented generation chatbot health Indonesia,from_publication_date:2024-01-01,20,20
+3,system,sys_3,retrieval-augmented generation Islamic chatbot Indonesia hadith Quran,from_publication_date:2024-01-01,20,20
+4,system,sys_4,retrieval-augmented generation Vietnamese question answering,from_publication_date:2024-01-01,20,20
+5,system,sys_5,retrieval-augmented generation Thai language,from_publication_date:2024-01-01,20,20
+6,system,sys_6,retrieval-augmented generation Malay Malaysia chatbot,from_publication_date:2024-01-01,20,20
+7,system,sys_7,retrieval-augmented generation Filipino Tagalog,from_publication_date:2024-01-01,20,20
+8,system,sys_8,retrieval-augmented generation medical chatbot Vietnam,from_publication_date:2024-01-01,20,20
+9,system,sys_9,retrieval-augmented generation education chatbot Thailand,from_publication_date:2024-01-01,20,20
+10,system,sys_10,large language model chatbot RAG Bahasa Indonesia evaluation RAGAS,from_publication_date:2024-01-01,20,20
+11,system,sys_11,retrieval-augmented generation Khmer Lao Myanmar Burmese,from_publication_date:2024-01-01,20,20
+12,system,sys_12,retrieval augmented generation student academic chatbot Indonesia,from_publication_date:2024-01-01,20,20
+13,system,sys_13,retrieval-augmented generation fiqh question answering,from_publication_date:2024-01-01,20,20
+14,system,s2_1,Vietnamese medical chatbot large language model retrieval,from_publication_date:2024-01-01,20,20
+15,system,s2_2,Vietnamese healthcare question answering large language model,from_publication_date:2024-01-01,20,20
+16,system,s2_3,Vietnamese university student chatbot large language model,from_publication_date:2024-01-01,20,20
+17,system,s2_4,Thai medical chatbot large language model,from_publication_date:2024-01-01,20,20
+18,system,s2_5,Thai healthcare large language model retrieval,from_publication_date:2024-01-01,20,20
+19,system,s2_6,Thai student education chatbot large language model retrieval,from_publication_date:2024-01-01,20,20
+20,system,s2_7,Buddhist chatbot large language model retrieval Thai,from_publication_date:2024-01-01,20,20
+21,system,s2_8,Malaysia university chatbot large language model retrieval augmented,from_publication_date:2024-01-01,20,20
+22,system,s2_9,Malay health chatbot large language model,from_publication_date:2024-01-01,20,20
+23,system,s2_10,Filipino health chatbot large language model,from_publication_date:2024-01-01,20,20
+24,system,s2_11,Indonesian Quran question answering large language model,from_publication_date:2024-01-01,20,20
+25,system,s2_12,pesantren Islamic boarding school chatbot large language model,from_publication_date:2024-01-01,20,20
+26,system,s2_13,zakat chatbot retrieval augmented generation,from_publication_date:2024-01-01,20,20
+27,system,s2_14,Indonesian mental health chatbot large language model retrieval,from_publication_date:2024-01-01,20,20
+28,system,s2_15,Indonesian medical question answering large language model,from_publication_date:2024-01-01,20,20
+29,background,ling_1,Vietnamese word segmentation diacritics language model,from_publication_date:2024-01-01,20,20
+30,background,ling_2,Vietnamese diacritic restoration,from_publication_date:2024-01-01,20,20
+31,background,ling_3,Vietnamese text embedding retrieval benchmark,from_publication_date:2024-01-01,20,20
+32,background,ling_4,Vietnamese large language model evaluation benchmark,from_publication_date:2024-01-01,20,20
+33,background,ling_5,Thai word segmentation tokenization,from_publication_date:2024-01-01,20,20
+34,background,ling_6,Thai large language model,from_publication_date:2024-01-01,20,20
+35,background,ling_7,Thai text embedding sentence retrieval,from_publication_date:2024-01-01,20,20
+36,background,ling_8,Thai question answering dataset evaluation,from_publication_date:2024-01-01,20,20
+37,background,ling_9,Indonesian large language model evaluation benchmark,from_publication_date:2024-01-01,20,20
+38,background,ling_10,Indonesian morphology stemming information retrieval,from_publication_date:2024-01-01,20,20
+39,background,ling_11,Malay language model benchmark,from_publication_date:2024-01-01,20,20
+40,background,ling_12,Southeast Asian languages large language models benchmark,from_publication_date:2024-01-01,20,20
+41,background,ling_13,tokenization disparity multilingual languages tokenizer fairness,from_publication_date:2024-01-01,20,20
+42,background,ling_14,tokenizer fertility low-resource languages LLM cost,from_publication_date:2024-01-01,20,20
+43,background,ling_15,ROUGE BLEU evaluation non-English languages tokenization,from_publication_date:2024-01-01,20,20
+44,background,ling_16,BERTScore multilingual evaluation metric reliability,from_publication_date:2024-01-01,20,20
+45,background,ling_17,LLM-as-a-judge multilingual evaluation reliability,from_publication_date:2024-01-01,20,20
+46,background,ling_18,RAGAS evaluation retrieval augmented generation metrics,from_publication_date:2024-01-01,20,20
+47,background,ling_19,evaluation of retrieval-augmented generation survey,from_publication_date:2024-01-01,20,20
+48,background,ling_20,multilingual dense retrieval embedding model,from_publication_date:2024-01-01,20,20
+49,background,ling_21,cross-lingual retrieval augmented generation low-resource languages,from_publication_date:2024-01-01,20,20
+50,background,ling_22,hallucination faithfulness medical large language model evaluation,from_publication_date:2024-01-01,20,20
+51,background,ling_23,chrF character n-gram metric evaluation,from_publication_date:2024-01-01,20,20
+52,background,ling_24,code-switching Indonesian English NLP,from_publication_date:2024-01-01,20,20
+53,background,j_1,Vietnamese natural language processing pretrained language model,"from_publication_date:2024-01-01,type:article",20,20
+54,background,j_2,Vietnamese question answering retrieval,"from_publication_date:2024-01-01,type:article",20,20
+55,background,j_3,Vietnamese tokenization word segmentation,"from_publication_date:2024-01-01,type:article",20,20
+56,background,j_4,Thai natural language processing language model,"from_publication_date:2024-01-01,type:article",20,20
+57,background,j_5,Thai word segmentation,"from_publication_date:2024-01-01,type:article",20,20
+58,background,j_6,Thai information retrieval question answering,"from_publication_date:2024-01-01,type:article",20,20
+59,background,j_7,Indonesian natural language processing large language model,"from_publication_date:2024-01-01,type:article",20,20
+60,background,j_8,Indonesian question answering retrieval,"from_publication_date:2024-01-01,type:article",20,20
+61,background,j_9,Malay natural language processing,"from_publication_date:2024-01-01,type:article",20,20
+62,background,j_10,low-resource languages large language models survey,"from_publication_date:2024-01-01,type:article",20,20
+63,background,j_11,tokenization multilingual large language models,"from_publication_date:2024-01-01,type:article",20,20
+64,background,j_12,retrieval-augmented generation evaluation metrics,"from_publication_date:2024-01-01,type:article",20,20
+65,background,j_13,retrieval-augmented generation survey,"from_publication_date:2024-01-01,type:article",20,20
+66,background,j_14,retrieval-augmented generation healthcare,"from_publication_date:2024-01-01,type:article",20,20
+67,background,j_15,retrieval-augmented generation education,"from_publication_date:2024-01-01,type:article",20,20
+68,background,j_16,large language models Islamic religious text,"from_publication_date:2024-01-01,type:article",20,20
+69,background,j_17,evaluation metrics natural language generation automatic human correlation,"from_publication_date:2024-01-01,type:article",20,20
+70,background,j_18,multilingual large language models survey,"from_publication_date:2024-01-01,type:article",20,20
+71,background,j_19,text embedding multilingual semantic similarity low-resource,"from_publication_date:2024-01-01,type:article",20,20
+72,background,j_20,hybrid retrieval BM25 dense reranking,"from_publication_date:2024-01-01,type:article",20,20
+73,background,j_21,Southeast Asian languages natural language processing,"from_publication_date:2024-01-01,type:article",20,20
+74,background,j_22,diacritics accent Vietnamese text normalization,"from_publication_date:2024-01-01,type:article",20,20

@@ -1,0 +1,23 @@
+{
+ "Vietnamese": {
+  "r1_default": -0.23,
+  "r1_ws": -0.25,
+  "r1_rx": -0.25,
+  "r1_seg": -0.37,
+  "chrf": -0.3
+ },
+ "Thai": {
+  "r1_default": 0.0,
+  "r1_ws": 0.0,
+  "r1_rx": -0.6,
+  "r1_seg": -0.22,
+  "chrf": -0.33
+ },
+ "Indonesian": {
+  "r1_default": -0.29,
+  "r1_ws": -0.29,
+  "r1_rx": -0.29,
+  "r1_seg": -0.11,
+  "chrf": -0.41
+ }
+}
